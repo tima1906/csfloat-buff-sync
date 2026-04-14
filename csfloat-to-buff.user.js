@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         CSFloat → Buff Price Sync
 // @namespace    http://tima1906/csfloat-to-buff
-// @version      2.7
+// @version      2.8
 // @description  Fetch stall data from multiple Steam accounts on CSFloat and auto-fill prices on buff.163.com
 // @author       https://t.me/tima1906
 // @match        https://buff.163.com/market/steam_inventory*
@@ -24,7 +24,7 @@
     const CONFIG = {
         exchangeRate: 6.93,    // USD → CNY
         csfloatFee: 0.98,     // CSFloat seller fee (2%)
-        buffFee: 0.975,       // Buff listing fee (2.5%)
+        buffFee: 0.985,       // Buff listing fee (1.5%)
         storageKey: 'csfloat_items',
     };
 
